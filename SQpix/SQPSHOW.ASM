@@ -1,3 +1,5 @@
+; SPDX-License-Identifier: MIT
+
 ; SQPSHOW.CMD - Affiche une image
 ; Syntaxe : SQPSHOW,fichier.sqp
 
